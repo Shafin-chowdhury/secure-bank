@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": "24597495-fdb6-4702-89d1-af8ffd6321c9",
+      "username": "shafin chowdhury",
+      "email": "shafinchowdhury2001@gmail.com",
+      "passwordHash": "$2b$12$.ECWEe.iGlGavY7R5mF37ut9PaNvRsmSMcdgCfP37EorK2m/Fsgbq",
+      "role": "ADMIN",
+      "balance": 5000,
+      "failedAttempts": 0,
+      "lockUntil": null,
+      "twoFactorCode": null,
+      "twoFactorExp": null,
+      "resetToken": null,
+      "resetTokenExp": 1796572797057,
+      "devices": [],
+      "resetTokenHash": "b0f7bd5f1da70b6fcb9d328efea93251dd3271b251d65d673e57de077c43604f"
+    },
+    {
+      "id": "8fd41360-c5b1-4b46-b25b-02f958246a51",
+      "username": "shafin",
+      "email": "schowdhury@gmail.com",
+      "passwordHash": "$2b$12$0eADpCgzObNwLys.PkjOz.CPTmQX07M3DEf0028iMDOhyYQniTCBu",
+      "role": "USER",
+      "balance": 5000,
+      "failedAttempts": 0,
+      "lockUntil": null,
+      "twoFactorCode": "c28d13795ab3779bb9d2fb0d4a08bfaf4a2cb92a90485f09f6ec2f9c9655feea",
+      "twoFactorExp": 1796711091111,
+      "resetToken": null,
+      "resetTokenExp": null,
+      "devices": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      ]
+    },
+    {
+      "id": "c090c9df-a864-466b-885c-b954bf19e5e3",
+      "username": "sayma",
+      "email": "saymaalhaque131@gmail.com",
+      "passwordHash": "$2b$12$ZYBJTsAtNXRleqCFkbazT.0w59Rhn77Jtin9lsrco/Z/Ox0ZIqPje",
+      "role": "USER",
+      "balance": 5000,
+      "failedAttempts": 0,
+      "lockUntil": null,
+      "twoFactorCode": "5c42dfd6baa5c9ba884ee959bf48b4848e9dece87a92c62fc7afb24908412fdb",
+      "twoFactorExp": 1796569229693,
+      "resetToken": null,
+      "resetTokenExp": null,
+      "devices": []
+    },
+    {
+      "id": "202d4ad0-3185-4ff1-819e-6c36ab328d66",
+      "username": "shafinc",
+      "email": "cshafin791@gmail.com",
+      "passwordHash": "$2b$12$w4U..XffVOUo7NNAROY3Xe1aFdYIEV3rnBQ4RvFcYE0dcQvf3yBPO",
+      "role": "USER",
+      "balance": 5000,
+      "failedAttempts": 0,
+      "lockUntil": null,
+      "twoFactorCode": null,
+      "twoFactorExp": null,
+      "resetToken": null,
+      "resetTokenExp": null,
+      "devices": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      ]
+    },
+    {
+      "id": "8e0dcb3a-8762-4b7c-8d7b-c181791c4c44",
+      "username": "shafish",
+      "email": "shafinchowdhury2025@gmail.com",
+      "passwordHash": "$2b$12$k.vFwnvlTyGVBYTCTOCPwOkw8JD/F4SvcrUnjcBpWY1xpkxiY7Ke6",
+      "role": "USER",
+      "balance": 5000,
+      "failedAttempts": 0,
+      "lockUntil": null,
+      "twoFactorCode": null,
+      "twoFactorExp": null,
+      "resetToken": null,
+      "resetTokenExp": null,
+      "devices": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+      ]
+    }
+  ],
+  "transactions": []
+}
